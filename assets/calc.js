@@ -1,0 +1,1 @@
+window.CALC={o:{a:['pct',function({cost,leads,close,val,mar}){return (leads*close/100*val*mar/100-cost)/cost*100}],b:['usd',function({cost,leads,close,val,mar}){return cost/leads}],c:['num',function({cost,leads,close,val,mar}){return leads*close/100}],d:['usd',function({cost,leads,close,val,mar}){return leads*close/100*val}]},share:"{a} return, {b} per qualified lead"};
